@@ -1,3 +1,6 @@
+- Nama : Wilson Fabian
+- NIM : 20240801098
+
 # TabungKu Mobile
  
 Aplikasi Flutter untuk pencatatan tabungan pribadi yang terhubung ke REST API TabungKu (FastAPI) berautentikasi JWT. Aplikasi memakai GetX, Dio, dan `flutter_secure_storage`. Seluruh transaksi tersimpan di backend dan dipisahkan berdasarkan akun.
