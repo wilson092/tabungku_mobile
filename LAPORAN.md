@@ -1,4 +1,3 @@
-
 # Laporan TabungKu Mobile
 
 ## 1. Rancangan Layout
@@ -7,15 +6,15 @@ Aplikasi menggunakan satu tema hijau yang konsisten, latar terang, kartu bersudu
 
 ### Tangkapan Layar Emulator
 
-![Form login TabungKu](screenshots/login.png)
+![Form login TabungKu](docs/screenshots/login.png)
 
 *Gambar 1. Halaman Login TabungKu (`docs/screenshots/login.png`).*
 
-![Dashboard dan daftar transaksi TabungKu](screenshots/dashboard.png)
+![Dashboard dan daftar transaksi TabungKu](docs/screenshots/dashboard.png)
 
 *Gambar 2. Dashboard menampilkan total saldo, ringkasan pemasukan/pengeluaran, daftar transaksi terbaru, dan tombol Tambah (`docs/screenshots/dashboard.png`).*
 
-![Form tambah transaksi TabungKu](screenshots/transaksi.png)
+![Form tambah transaksi TabungKu](docs/screenshots/transaksi.png)
 
 *Gambar 3. Form tambah transaksi dengan pilihan jenis, judul, nominal, tanggal, catatan, dan keyboard terbuka (`docs/screenshots/transaksi.png`).*
 
@@ -121,10 +120,16 @@ Test `test/api_error_test.dart` menggunakan `HttpClientAdapter` tiruan. Perintah
 | HTTP 401 → `requiresLogin` dan header Bearer | `statusCode=401`; header terkirim | LULUS |
 | HTTP 403 → pesan akses ditolak | `statusCode=403` | LULUS |
 | HTTP 5xx → pesan server bermasalah | `statusCode=500` | LULUS |
-| JSON rusak → pesan data tak terbaca | LULUS |
+| JSON rusak → pesan data tak terbaca | Pesan sesuai setelah perbaikan `ErrorMapper` | LULUS |
 
 `flutter analyze`: **No issues found**. 
 
 ## 7. Kesimpulan
 
-8 test backend dan 6 test adapter Dio lulus setelah perbaikan parsing JSON. Test widget juga memverifikasi tampilan responsif pada ukuran yang diuji, validasi form, navigasi tambah transaksi, dan pengisian draft dari route arguments.
+8 test backend dan 6 test adapter Dio lulus setelah perbaikan parsing JSON. Test widget juga memverifikasi tampilan responsif pada ukuran yang diuji, validasi form, named routes, dan pengisian draft dari route arguments.
+
+---
+
+## 8. Dokumentasi Demonstrasi
+
+Rekaman demonstrasi aplikasi: [Tonton di Google Drive](https://drive.google.com/file/d/1hQnArZBttsQwgqpiOcnGTOzqdxW0Y437/view)

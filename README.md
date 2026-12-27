@@ -126,6 +126,6 @@ Hasil yang tercatat: 8 test backend lulus, 6 test galat dengan adapter Dio tirua
  
 ## Dokumentasi
  
-- [Kontrak API](docs/ENDPOINTS.md)
-- [Laporan](docs/LAPORAN.md)
+- [Kontrak API](ENDPOINTS.md)
+- [Laporan](LAPORAN.md)
  
